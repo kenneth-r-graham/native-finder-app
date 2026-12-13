@@ -1,0 +1,33 @@
+{
+  "notice": "Derived search indexes. KRDict equivalents, aligned senses and JMdict glosses retain their respective source licences.",
+  "sources": [
+    {
+      "source": "한국어기초사전 (Korean Learners' Dictionary), National Institute of Korean Language",
+      "license": "CC BY-SA 2.0 KR",
+      "url": "https://krdict.korean.go.kr",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/"
+    },
+    {
+      "source": "JMdict (Electronic Dictionary Research and Development Group)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "counts": {
+    "jm": 267707,
+    "rows": 76833,
+    "ko": 32721,
+    "ar": 41201,
+    "en": 54441,
+    "es": 49732,
+    "fr": 55686,
+    "id": 47549,
+    "ja": 99382,
+    "mn": 53858,
+    "ru": 50506,
+    "th": 91646,
+    "vi": 68310,
+    "zh": 55741
+  }
+}
