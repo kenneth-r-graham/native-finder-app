@@ -1,6 +1,6 @@
 {
   "deskNear": { "message": "Open overlay near cursor" },
-  "deskNearHelp": { "message": "Off by default. The panel opens at the top center of your primary or selected display. Drag the title to move it." },
+  "deskNearHelp": { "message": "Drag the Native logo to set the panel’s position. Native remembers it on this device, even after a restart. Turn this on to open by the pointer instead." },
   "deskTray": { "message": "Keep running in the background when closed" },
   "deskTrayHelp": { "message": "Overlay shortcuts stay active. Use the tray icon to reopen Native or quit." },
   "deskTrayError": { "message": "Could not save this setting. Try again." },
