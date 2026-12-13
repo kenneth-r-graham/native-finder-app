@@ -1,4 +1,7 @@
 {
+  "deskTray": { "message": "Keep running in the background when closed" },
+  "deskTrayHelp": { "message": "Overlay shortcuts stay active. Use the tray icon to reopen Native Finder or quit." },
+  "deskTrayError": { "message": "Could not save this setting. Try again." },
   "extName": { "message": "Native Finder (dev)" },
   "extDescription": { "message": "Read native content in the language you're learning." },
   "popupDetected": { "message": "Detected on this page" },
