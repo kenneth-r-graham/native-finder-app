@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Native · YouTube</title>
+<style>:root{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;color:#f3f5f4;--green:#92d8a9;background:#0c0e0f;font:14px/1.4 system-ui,sans-serif}*{box-sizing:border-box}[hidden]{display:none!important}body{flex-direction:column;height:100dvh;margin:0;display:flex}header,form,.actions{align-items:center;gap:8px;display:flex}header{background:#111414;border-bottom:1px solid #262b29;padding:10px 15px}#brand{letter-spacing:.045em;color:var(--green);margin-right:10px;font-size:18px;font-weight:850}button,input{font:inherit;color:inherit;background:#1c211f;border:1px solid #3b4440;border-radius:8px;padding:8px 12px;font-size:13px}button{cursor:pointer;white-space:nowrap;font-weight:600}button:hover{background:#293830}button:focus-visible,input:focus-visible{outline:2px solid var(--green)}input{background:#101413;width:100%;min-width:0}button[aria-pressed=true],form button{background:#285d40;border-color:#46845f}form{flex:1;max-width:660px;margin-right:auto}.actions{margin-left:auto}main{background:#030404;flex:1;min-height:0;position:relative;overflow:hidden}#blank{text-align:center;width:min(90%,470px);position:absolute;top:45%;left:50%;transform:translate(-50%,-50%)}#blank h1{letter-spacing:-.02em;margin:0;font-size:24px}#blank p,footer{color:#b7c4bc}footer{background:#101413;padding:8px 16px;font-size:12px}iframe{border:none;width:100%;height:100%;display:block}.nf-cue{z-index:5;border-radius:9px;align-items:stretch;width:max-content;max-width:96%;padding:4px 9px;display:flex;position:absolute;transform:translate(-50%,-100%)}.nf-cue button{touch-action:none;color:#aeefbd;cursor:grab;opacity:.32;background:0 0;border:none;padding:3px 7px;font-size:17px;line-height:1}.nf-cue:hover button,.nf-cue button:focus-visible{opacity:1}native-finder-subs{overflow-wrap:anywhere;white-space:pre-line;text-align:center;cursor:text;max-height:47vh;font-weight:550;line-height:1.35;display:block;overflow:auto}#full{opacity:0;z-index:7;position:absolute;top:12px;right:12px}:is(main:fullscreen #full:hover,main:fullscreen #full:focus-visible){opacity:1}main:not(:fullscreen) #full{display:none}@media (max-width:690px){header{flex-wrap:wrap;padding:8px}form{flex-basis:100%;order:3;max-width:none}}</style>
+  <script type="module" crossorigin src="./assets/study-DTKAOFZb.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/dict-CUsy1yqd.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CRzLMJPS.js">
+  <link rel="modulepreload" crossorigin href="./assets/shim-Dw2P9FGp.js">
+  <link rel="modulepreload" crossorigin href="./assets/desktop-surfaces-D3Rnd1-f.js">
+  <link rel="modulepreload" crossorigin href="./assets/languages-DMEqzA55.js">
+  <link rel="modulepreload" crossorigin href="./assets/settings-OpfxLQdU.js">
+</head>
+<body>
+<header>
+  <div id="brand">NATIVE</div>
+  <form><input type="text" aria-label="YouTube link" placeholder="Paste a YouTube link" spellcheck="false" autocomplete="off" maxlength="2048" required><button>Open</button></form>
+  <div class="actions">
+    <button id="mode" aria-pressed="true" title="Switch between interactive and original captions">Interactive CC</button>
+    <button id="reset" title="Reset caption position">Reset</button>
+    <button id="expand" aria-label="Full screen" title="Full screen">⛶</button>
+  </div>
+</header>
+<main>
+  <div id="blank"><h1>Watch with interactive captions</h1><p>Paste a YouTube link above. Turn on CC in the player and choose the language you want to study.</p></div>
+  <div class="nf-cue" hidden><button id="move" aria-label="Move captions" title="Drag to move · Double-click to reset">⠿</button><native-finder-subs dir="auto"></native-finder-subs></div>
+  <button id="full">Exit full screen</button>
+</main>
+<footer role="status">Pause the original tab to avoid hearing the video twice.</footer>
+</body></html>
