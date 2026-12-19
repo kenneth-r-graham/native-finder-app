@@ -1,0 +1,9 @@
+German names and English labels and descriptions from Wikidata contributors.
+https://www.wikidata.org/wiki/Wikidata:Licensing
+Wikidata structured data is released under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Native selects notable people, places, companies and organizations, including
+German-speaking regions. Names use German or multilingual labels and selected
+aliases. Native normalizes and deduplicates the data for offline lookup.
+For the item, sources and edit history, visit https://www.wikidata.org/wiki/<QID>.

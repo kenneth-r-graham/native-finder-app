@@ -1,0 +1,14 @@
+German supplemental lexical data © German Wiktionary contributors.
+Adapted from the German-language Wiktionary extract by Kaikki.org
+(Wiktextract, Tatu Ylonen et al.).
+https://kaikki.org/dewiktionary/rawdata.html
+https://kaikki.org/dewiktionary/Deutsch/index.html
+
+For attribution and edit history visit the German section of the entry at
+https://de.wiktionary.org/wiki/<headword>#Deutsch and select Versionsgeschichte.
+
+Native selects and orders German entries, English translations, pronunciations
+and inflected forms, labels usage and grammar, and repackages them for local
+lookup. The adapted dictionary is distributed under Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/

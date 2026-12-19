@@ -1,0 +1,11 @@
+{
+  "source": "German Wiktionary contributors via Kaikki.org",
+  "url": "https://kaikki.org/dewiktionary/raw-wiktextract-data.jsonl.gz",
+  "source_sha256": "509e57bd4a92ae2ff7723634bb38d988d3ca86f7d490495b9ffe241aed27a474",
+  "base_sha256": "e03a7566e36a1305af9eb4a966cf4d6c610f7a5f1c019fa0095ec48c3a18f02f",
+  "license": "CC BY-SA 4.0",
+  "entries": 31349,
+  "headwords": 31198,
+  "forms": 73510,
+  "pronunciations": 29406
+}
